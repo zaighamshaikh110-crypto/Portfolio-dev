@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zaigham | Cyber Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', monospace;
+}
+
+body {
+  background: radial-gradient(circle at top, #020617, #000000);
+  color: #00ffcc;
+  overflow-x: hidden;
+}
+
+/* animated background grid */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(transparent 95%, rgba(0,255,204,0.1) 96%),
+              linear-gradient(90deg, transparent 95%, rgba(0,255,204,0.1) 96%);
+  background-size: 40px 40px;
+  z-index: -1;
+  animation: moveGrid 8s linear infinite;
+}
+
+@keyframes moveGrid {
+  from { transform: translateY(0); }
+  to { transform: translateY(40px); }
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 50px;
+  text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
+
+p {
+  color: #7fffd4;
+}
+
+/* glowing box */
+.glow-box {
+  margin: 30px auto;
+  max-width: 900px;
+  padding: 20px;
+  border: 1px solid #00ffcc;
+  box-shadow: 0 0 20px #00ffcc;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.6);
+}
+
+/* sections */
+section {
+  padding: 20px;
+}
+
+h2 {
+  color: #00ffcc;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* skills */
+.skills span {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 5px;
+  border: 1px solid #00ffcc;
+  border-radius: 5px;
+  box-shadow: 0 0 8px #00ffcc;
+}
+
+/* projects */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  padding: 15px;
+  border: 1px solid #00ffcc;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.5);
+  box-shadow: 0 0 10px #00ffcc;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffcc;
+}
+
+/* typing effect */
+.typing {
+  border-right: 2px solid #00ffcc;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 4s steps(40,end) forwards;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  border-top: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ZAIGHAM ALI SHAikh</h1>
+  <p class="typing">Frontend Developer | HTML | CSS | JavaScript | Cyber UI Designer</p>
+</header>
+
+<div class="glow-box">
+  <section>
+    <h2>> ABOUT_SYSTEM</h2>
+    <p>
+      I am a passionate frontend developer learning modern web technologies.
+      I build futuristic UI designs, cyber-style websites and interactive web apps.
+    </p>
+  </section>
+
+  <section>
+    <h2>> SKILLS_MODULE</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Cyber UI</span>
+      <span>Responsive Design</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>> PROJECT_DATABASE</h2>
+    <div class="projects">
+      <div class="card">Contract Bridge System</div>
+      <div class="card">Mole Game Engine</div>
+      <div class="card">PKR Converter Tool</div>
+      <div class="card">General Store WebApp</div>
+      <div class="card">School Coding Portal</div>
+      <div class="card">News Cyber Website</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>> CONTACT_PROTOCOL</h2>
+    <p>Email: zaigham@example.com</p>
+    <p>Status: AVAILABLE FOR FREELANCE</p>
+  </section>
+</div>
+
+<footer>
+  SYSTEM STATUS: ONLINE | PORTFOLIO ACTIVE
+</footer>
+
+</body>
+</html>
